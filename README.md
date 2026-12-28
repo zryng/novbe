@@ -29,6 +29,10 @@ Bütün sayt `index.html` faylındadır:
 - Məlumat Supabase bazasındadır. Brauzer bazaya birbaşa çata bilmir.
 - Xəstəyə serverdən yalnız öz məlumatı və sıradakıların sayı göndərilir.
 
+## Tətbiq kimi quraşdırmaq
+
+Sayt telefonun və ya kompüterin ana ekranına quraşdırılır. Bunun üçün `manifest.webmanifest`, `sw.js` və `icon-*.png` faylları `index.html` ilə eyni yerdə durmalıdır.
+
 ## Məhdudiyyətlər
 
 - Nümunə adlar, xəstəxanalar, aptek qalığı və analiz normaları uydurmadır.

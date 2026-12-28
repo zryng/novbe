@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Növbəm: xəstəxana növbəsi",
+  "short_name": "Növbəm",
+  "description": "Həkim növbəsi, analizlər və elektron resept",
+  "lang": "az",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#dcebf4",
+  "theme_color": "#dcebf4",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Kabinetim", "url": "./#kabinet" },
+    { "name": "Damlanın yolu", "url": "./#oyun" }
+  ]
+}
