@@ -22,17 +22,16 @@ Bütün sayt `index.html` faylındadır:
 | `<script id="oyun">` | Oyunun mərhələləri, hərəkəti və rəsmi |
 | Son `<script>` | Səhifələr, kabinetlər, saxlama, oyunun idarəsi |
 
-## İşə salmaq
+## Necə işləyir
 
-`index.html` faylını brauzerdə açın. Quraşdırma lazım deyil.
-
-Claude-dan kənarda açılanda:
-
-- məlumat yalnız həmin brauzerdə saxlanır, cihazlar arasında paylaşılmır;
-- səslə oxu, danışaraq yazma və sayt sahibini hesabdan tanıma işləmir.
+- `index.html` GitHub Pages-də açılır və bütün dəyişiklikləri serverə göndərir.
+- Server Supabase-dəki `novbem` adlı Edge Function-dur. Kimin nəyi görə və nə edə biləcəyinə o qərar verir.
+- Məlumat Supabase bazasındadır. Brauzer bazaya birbaşa çata bilmir.
+- Xəstəyə serverdən yalnız öz məlumatı və sıradakıların sayı göndərilir.
 
 ## Məhdudiyyətlər
 
-- Adlar, xəstəxanalar, aptek qalığı və analiz normaları uydurmadır.
-- PIN güclü qoruma deyil. Xəstə məlumatı server səviyyəsində ayrılmayıb.
+- Nümunə adlar, xəstəxanalar, aptek qalığı və analiz normaları uydurmadır.
+- SMS təsdiqi, ehtiyat nüsxə və müstəqil təhlükəsizlik yoxlaması hələ yoxdur.
 - Həqiqi xəstə məlumatı yazmayın və bu repoya əlavə etməyin.
+- Supabase-in gizli (`sb_secret_`) açarını və sahib kodunu bu repoya yazmayın.
